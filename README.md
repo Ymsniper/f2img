@@ -6,7 +6,24 @@ I wrote it to keep backups on photo services that store images exactly as upload
 
 Here is that round trip: four files packed into a 7z, encoded into two PNGs, uploaded to Amazon Photos, then downloaded and decoded back. The 7z step isn't needed, f2img takes folders directly.
 
-![Four files packed into a 7z, encoded into two PNGs, uploaded to Amazon Photos, downloaded and decoded back](images/demo.png)
+<table>
+<tr>
+<td><img src="images/1-files.png" alt="The four files in Dolphin"><br>1. The files</td>
+<td><img src="images/2-archive.png" alt="The files packed into files-zipped.7z"><br>2. Packed into a 7z</td>
+</tr>
+<tr>
+<td><img src="images/3-encode.png" alt="Running f2img.py, gpg asks for a passphrase"><br>3. Encode, gpg asks for a passphrase</td>
+<td><img src="images/4-images.png" alt="Two PNGs in files-zipped.7z.images"><br>4. Two PNGs come out</td>
+</tr>
+<tr>
+<td><img src="images/5-amazon.png" alt="Both PNGs uploaded to an Amazon Photos folder"><br>5. Uploaded to Amazon Photos</td>
+<td><img src="images/6-download.png" alt="AmazonPhotos.zip downloaded and extracted to a test folder"><br>6. Downloaded and extracted</td>
+</tr>
+<tr>
+<td><img src="images/7-decode.png" alt="Running f2img.py on the downloaded folder"><br>7. Decode</td>
+<td><img src="images/8-restored.png" alt="The four original files restored"><br>8. Files are back</td>
+</tr>
+</table>
 
 ## Requirements
 
