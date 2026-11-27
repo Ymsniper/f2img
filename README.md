@@ -4,6 +4,10 @@ Packs files and folders into PNG images, then turns the images back into the ori
 
 I wrote it to keep backups on photo services that store images exactly as uploaded. A test round trip through Amazon Photos came back with PNGs identical to the ones I uploaded, and they decoded fine. Check the terms of whatever service you use first, since unlimited photo plans are meant for photos.
 
+Here is that round trip: four files packed into a 7z, encoded into two PNGs, uploaded to Amazon Photos, then downloaded and decoded back. The 7z step isn't needed, f2img takes folders directly.
+
+![Four files packed into a 7z, encoded into two PNGs, uploaded to Amazon Photos, downloaded and decoded back](images/demo.png)
+
 ## Requirements
 
 Python 3.9 or newer with Pillow, plus `tar`, `zstd` and `gpg` on your PATH. Only tested on Linux.
